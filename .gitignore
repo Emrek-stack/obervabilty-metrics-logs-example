@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+
+# User/IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Docker
+**/.docker

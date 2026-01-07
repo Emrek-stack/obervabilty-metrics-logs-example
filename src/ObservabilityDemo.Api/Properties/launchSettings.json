@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "ObservabilityDemo.Api": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "applicationUrl": "http://localhost:8080",
+      "environmentVariables": {
+        "ASPNETCORE_URLS": "http://+:8080",
+        "OTEL_SERVICE_NAME": "observabilitydemo-api",
+        "OTEL_RESOURCE_ATTRIBUTES": "service.version=1.0.0,deployment.environment=dev",
+        "OTEL_EXPORTER_OTLP_ENDPOINT": "http://localhost:4317"
+      }
+    }
+  }
+}
